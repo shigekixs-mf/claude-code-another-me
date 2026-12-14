@@ -2,6 +2,13 @@
 
 いつ何を変えたかを、新しい順に書きます。
 
+## 2026-12-14
+
+- `article-verification-kit`（記事検証キット）を追加。出版記念イベントの来場者特典
+  - `.claude/skills/fact-check/`、`.claude/agents/`（fact-checker・editorial-reviewer）
+  - `templates/`（検証レポート・主張の台帳・版と人の判断記録・編集方針）、`scripts/`（引用の実在照合・版の識別）
+- `downloads/article-verification-kit.zip` を追加
+
 ## v0.1（2026-10-29）
 
 刊行前の準備版。

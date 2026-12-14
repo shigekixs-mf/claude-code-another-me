@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "articles": [
+    {
+      "id": "2026-12-14_sample",
+      "body_version": "",
+      "claims": [
+        {
+          "claim_id": "c01",
+          "field": "開催日",
+          "value": "2026年12月14日（日）19:00〜",
+          "used_in": ["title", "body"],
+          "source_url": "https://example.com/event",
+          "source_name": "主催者の告知ページ",
+          "source_type": "一次情報",
+          "source_quote": "2026年12月14日（日）19:00開始",
+          "fetched_at": "2026-12-14T10:00:00+09:00",
+          "verified_at": "",
+          "as_of": "告知ページの掲載時点",
+          "check_target": "通常の事実",
+          "importance": "重要",
+          "rating": "",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

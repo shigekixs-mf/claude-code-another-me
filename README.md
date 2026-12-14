@@ -15,6 +15,12 @@
 
 `example` フォルダの中は、著者が普段使っている作業フォルダと同じ構成にしています。
 
+### 記事検証キット（2026-12-14 出版記念イベントの来場者特典）
+
+| フォルダ | 中身 | 使い方 |
+|---|---|---|
+| [`article-verification-kit`](article-verification-kit/) | 著者が記事制作で使っている「主張の分解 → 根拠確認 → 別のAIで検証 → HOLD / CONDITIONAL / PASS → 人が判断」の手順を、Claude Code のスキル・サブエージェント・台帳テンプレートにしたもの | [まとめてダウンロード（zip）](downloads/article-verification-kit.zip)して、フォルダの README の手順で自分の作業フォルダへコピーする |
+
 ## GitHub で見ている方へ
 
 フォルダやファイルをクリックすると、中身を読めます。GitHub のアカウントがなくても読めます。
